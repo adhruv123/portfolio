@@ -4,7 +4,7 @@ export const profile = {
   name: 'Dhruv Antala',
   role: ['Backend Engineer', 'QA and AI Automation'], // the first part is bold
   intro: 'I build reliable web backends and automate repetitive work. I live in Berlin and study at HTW Berlin.',
-  status: 'Open to working student (Werkstudent), part-time, and internship opportunities.',
+  status: 'Open to working student (Werkstudent), and internship opportunities.',
   email: 'dhruvantala789@gmail.com',
   linkedin: 'https://www.linkedin.com/in/dhruv-antala-743810222',
   github: 'https://github.com/adhruv123',
